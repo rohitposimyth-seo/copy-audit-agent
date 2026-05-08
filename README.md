@@ -65,19 +65,38 @@ No external services. No copying URLs into separate tools. No clicking through 1
 
 ---
 
-## Install
+## Install (Recommended — works on any OS)
 
-Open Claude Code in your project and paste this into chat:
+Open Claude Code in any project and paste this **entire block** into the chat:
+
+```
+Install the Copy Audit skill from https://github.com/rohitposimyth-seo/copy-audit-agent
+
+Do this:
+1. Create directory ~/.claude/skills/copy-audit/references/ (create parent dirs as needed)
+2. Fetch https://raw.githubusercontent.com/rohitposimyth-seo/copy-audit-agent/main/.claude/skills/copy-audit/SKILL.md and write it to ~/.claude/skills/copy-audit/SKILL.md
+3. Fetch https://raw.githubusercontent.com/rohitposimyth-seo/copy-audit-agent/main/.claude/skills/copy-audit/references/brand-docs-map.md and write it to ~/.claude/skills/copy-audit/references/brand-docs-map.md
+4. Confirm the install by listing the files in ~/.claude/skills/copy-audit/
+5. Tell me to quit Claude Code (Cmd+Q on Mac / Alt+F4 on Windows) and reopen it to load the skill
+```
+
+Claude does the install itself using its built-in file tools — no shell, no curl, no Git Bash needed. Works on Mac, Windows, Linux equally.
+
+Quit Claude Code fully (**Cmd+Q** on Mac, **Alt+F4** on Windows) and reopen it after install.
+
+Run `/copy-audit [any-product-url]` to test.
+
+---
+
+## Alternative install (technical users — Mac, Linux, or Git Bash)
+
+If you have `curl` and `bash` available:
 
 ```
 Install Copy Audit by running: curl -fsSL https://raw.githubusercontent.com/rohitposimyth-seo/copy-audit-agent/main/install.sh | bash
 ```
 
-Claude will show what the script does — click **Yes** to confirm.
-
-Quit Claude Code fully (**Cmd+Q** on Mac, **Alt+F4** on Windows) and reopen it after install.
-
-That's it. Run `/copy-audit [any-product-url]` to test.
+Paste into Claude Code, confirm, quit + reopen. Same result.
 
 ---
 
